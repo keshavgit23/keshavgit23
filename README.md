@@ -4,7 +4,7 @@
 
 I build practical web applications with a focus on reliable backend workflows, clean user experiences, and solving real-world problems.
 
-Currently building **FlexiMeal**, a mess management platform.
+Currently building **FlexiMeal**, a Demand Analysis Platform
 
 ---
 
