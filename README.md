@@ -52,7 +52,6 @@ Explore my [GitHub repositories](https://github.com/keshavgit23?tab=repositories
 
 ## Currently Improving
 
-- Data Structures & Algorithms
 - Backend engineering and API reliability
 - Software testing and application quality
 - Fintech and payment infrastructure
@@ -62,8 +61,7 @@ Explore my [GitHub repositories](https://github.com/keshavgit23?tab=repositories
 ## Connect With Me
 
 - **GitHub:** [@keshavgit23](https://github.com/keshavgit23)
-- **LinkedIn:** [Add your LinkedIn URL](YOUR_LINKEDIN_URL)
-- **Portfolio:** [Add your portfolio](YOUR_PORTFOLIO_URL)
-- **Email:** YOUR_EMAIL
+- **LinkedIn:** [Add your LinkedIn URL](https://www.linkedin.com/in/krish-p-9a8b57279/)
+- **Email:** pawarKrish779@gmail.com
 
 *Open to learning, collaborating, and building meaningful software.*
