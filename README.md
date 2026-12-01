@@ -61,7 +61,7 @@ Explore my [GitHub repositories](https://github.com/keshavgit23?tab=repositories
 ## Connect With Me
 
 - **GitHub:** [@keshavgit23](https://github.com/keshavgit23)
-- **LinkedIn:** [Add your LinkedIn URL](https://www.linkedin.com/in/krish-p-9a8b57279/)
+- **LinkedIn:** [LinkedIn](https://www.linkedin.com/in/krish-p-9a8b57279/)
 - **Email:** pawarKrish779@gmail.com
 
 *Open to learning, collaborating, and building meaningful software.*
